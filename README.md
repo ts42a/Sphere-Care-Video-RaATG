@@ -150,14 +150,12 @@ Web preview works for UI; **calls require an Expo dev build + LiveKit** — see 
 
 ## Team
 
-| Name | Student ID |
-|------|------------|
-| Yu Han Yong | 8212041 |
-| Tonmoy Sarker | 8239083 |
-| Lite Ye | 8326009 |
-| ChingYu Chen | 7910058 |
-| ChenCheng Lu | 7316550 |
-| Araf Akhter | 8320561 |
+- Yu Han Yong
+- Tonmoy Sarker
+- Lite Ye
+- ChingYu Chen
+- ChenCheng Lu
+- Araf Akhter
 
 **Supervisor:** Aneta Guzowska — University of Wollongong
 
