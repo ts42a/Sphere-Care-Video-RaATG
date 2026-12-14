@@ -51,3 +51,10 @@ databases/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Binaries, recordings and local tool state
+*.exe
+*.webm
+.expo/
+ai/models/SRM/data/**/checkpoints/epoch_*.pt
+!ai/models/SRM/data/Motion/checkpoints/epoch_30.pt
